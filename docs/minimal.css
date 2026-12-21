@@ -290,3 +290,30 @@ body{font-size:16px;line-height:1.7}h1,h2,h3{font-weight:500;letter-spacing:-.04
 .lab-entry-caption path{opacity:0;stroke-dasharray:1 1;stroke-dashoffset:1;animation:lab-pen-draw var(--draw) var(--at) linear forwards}
 @keyframes lab-pen-draw{from{opacity:1;stroke-dashoffset:1}to{opacity:1;stroke-dashoffset:0}}
 @media(prefers-reduced-motion:reduce){.lab-entry{display:none}.entry-destination{opacity:1}}
+
+/* Advisor: current appointment and dated academic record. */
+.page-intro h1.advisor-title{font-weight:640}
+.advisor-main .role{color:#1a6883;font-weight:700;font-size:clamp(20px,1.8vw,24px);line-height:1.3;letter-spacing:-.025em}
+.advisor-main .affiliation{line-height:1.58;color:#344957}
+.advisor-contact{margin:21px 0 0;font-size:15px;line-height:1.6}
+.advisor-contact>div{display:grid;grid-template-columns:84px 1fr;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding:11px 0}
+.advisor-contact>div:last-child{border-bottom:1px solid var(--line)}
+.advisor-contact dt{color:#566975;font-size:14px;font-weight:600}
+.advisor-contact dd{margin:0;overflow-wrap:anywhere}
+.advisor-contact a,.advisor-main .bio a{color:#166e8a;text-decoration:underline;text-decoration-color:#a8c8d4;text-underline-offset:3px}
+.advisor-contact a:hover,.advisor-main .bio a:hover{color:#10495e;text-decoration-color:currentColor}
+.advisor-main .bio{margin-top:30px}
+.advisor-main .bio p{color:#41515b;line-height:1.75}
+.advisor-main .bio h2,.advisor-cv h2{font-size:22px;line-height:1.4;letter-spacing:-.025em;font-weight:700;color:var(--navy);border-bottom:1px solid #385260;margin:0;padding-bottom:12px}
+.advisor-cv>section{margin-top:clamp(36px,4vw,54px)}
+.advisor-cv .cv-row{display:grid;grid-template-columns:clamp(148px,14vw,182px) minmax(0,1fr);align-items:baseline;gap:0 22px;padding:19px 0;font-size:16px;line-height:1.58;color:#3b4b55}
+.advisor-cv .cv-period{font-size:14px;color:#516672;font-variant-numeric:tabular-nums;white-space:nowrap}
+.advisor-cv strong{display:block;font-size:17px;font-weight:700;letter-spacing:-.018em;color:var(--navy);margin-bottom:2px}
+@media(max-width:650px){
+  .page-intro h1.advisor-title{font-size:clamp(24px,8vw,40px)}
+  .advisor-contact>div{grid-template-columns:56px 1fr;gap:8px}
+  .advisor-cv .cv-row{grid-template-columns:1fr;gap:6px;padding:17px 0;font-size:15px}
+  .advisor-cv .cv-period{color:#1a6883}
+  .advisor-cv strong{font-size:16px}
+  .advisor-main .bio h2,.advisor-cv h2{font-size:20px}
+}
