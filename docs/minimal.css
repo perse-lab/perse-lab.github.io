@@ -173,10 +173,11 @@ body{font-size:16px;line-height:1.7}h1,h2,h3{font-weight:500;letter-spacing:-.04
   border:0;
   border-bottom:1px solid #cbd6db;
 }
-.project-card .eyebrow{grid-area:label;font-size:clamp(14px,1.18vw,15.5px);color:#227693}
-.project-card h2{grid-area:title;max-width:27em;margin:0;font-size:clamp(21px,1.9vw,25px);line-height:1.36;letter-spacing:-.036em;font-weight:400}
-.project-card p{grid-area:sponsor;margin:0;color:#526d7b;font-size:clamp(15px,1.28vw,17px);line-height:1.5}
-.project-card .dates{grid-area:period;text-align:right;margin:0;padding:0;color:#526d7b;font-size:clamp(14px,1.25vw,16.5px);line-height:1.4}
+.project-card .eyebrow{grid-area:label;font-size:clamp(14px,1.1vw,14.5px);color:#227693}
+.project-card h2{grid-area:title;max-width:27em;margin:0;font-size:clamp(20px,1.75vw,23px);line-height:1.36;letter-spacing:-.036em;font-weight:400}
+.project-card p{grid-area:sponsor;margin:0;color:#526d7b;font-size:clamp(14px,1.2vw,16px);line-height:1.5;word-break:keep-all}
+.project-card p [lang="ko"]{white-space:nowrap}
+.project-card .dates{grid-area:period;text-align:right;margin:0;padding:0;color:#526d7b;font-size:clamp(14px,1.17vw,15.5px);line-height:1.4}
 @media(max-width:950px){
   .project-card{
     grid-template-columns:1fr auto;
@@ -184,9 +185,9 @@ body{font-size:16px;line-height:1.7}h1,h2,h3{font-weight:500;letter-spacing:-.04
     padding:17px 0 21px;
     gap:10px 8px;
   }
-  .project-card .eyebrow,.project-card .dates{font-size:clamp(13px,3.5vw,15px)}
-  .project-card h2{max-width:none;font-size:clamp(18px,4.8vw,22px);line-height:1.32;margin-top:4px}
-  .project-card p{font-size:clamp(14px,3.72vw,16px)}
+  .project-card .eyebrow,.project-card .dates{font-size:clamp(13px,3.4vw,14px)}
+  .project-card h2{max-width:none;font-size:clamp(17px,4.55vw,21px);line-height:1.32;margin-top:4px}
+  .project-card p{font-size:clamp(14px,3.55vw,15px)}
 }
 @media(max-width:335px){
   .project-card{grid-template-columns:1fr;grid-template-areas:"label" "period" "title" "sponsor";gap:6px}
